@@ -10,6 +10,24 @@
 
 ---
 
+## 프로젝트 구조
+
+```
+src/main/java/com/soulbuddy
+├── domain/
+│   ├── chat/        # 상담 세션 · 대화          ← 담당
+│   ├── emotion/     # 감정 로그                 ← 담당
+│   ├── dashboard/   # 대시보드                  ← 담당
+│   ├── counseling/  # 상담센터 안내             (통합 후 버그 수정)
+│   ├── safety/      # 위험 이벤트               (통합 · 구조 정리)
+│   ├── summary/     # 상담 요약
+│   └── user/ auth/  # 회원 · 인증
+├── ai/              # LLM 연동 (프롬프트 · 분류 · 응답 파싱)
+└── global/          # 설정 · 인증 · 예외 처리 · 공통 응답
+```
+
+---
+
 ## 서비스 흐름
 
 ![앱 흐름도](docs/app-flow.png)
@@ -80,24 +98,6 @@ MySQL 8 · 테이블 11개 (인증/사용자 · 채팅 · 아카이브 · 세이
 | GET | `/api/dashboard/me` | 내 감정 통계 · 상담 요약 대시보드 |
 
 전체 명세는 서버 실행 후 `/swagger-ui.html`에서 확인할 수 있습니다.
-
----
-
-## 프로젝트 구조
-
-```
-src/main/java/com/soulbuddy
-├── domain/
-│   ├── chat/        # 상담 세션 · 대화          ← 담당
-│   ├── emotion/     # 감정 로그                 ← 담당
-│   ├── dashboard/   # 대시보드                  ← 담당
-│   ├── counseling/  # 상담센터 안내             (통합 후 버그 수정)
-│   ├── safety/      # 위험 이벤트               (통합 · 구조 정리)
-│   ├── summary/     # 상담 요약
-│   └── user/ auth/  # 회원 · 인증
-├── ai/              # LLM 연동 (프롬프트 · 분류 · 응답 파싱)
-└── global/          # 설정 · 인증 · 예외 처리 · 공통 응답
-```
 
 ---
 
