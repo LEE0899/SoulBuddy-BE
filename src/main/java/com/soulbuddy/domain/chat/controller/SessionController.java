@@ -31,12 +31,12 @@ public class SessionController {
 
     @Operation(
             summary = "세션 목록 조회",
-            description = "현재 사용자의 채팅 세션 목록을 조회합니다. 상태(ONGOING/ENDED) 필터 및 페이지네이션을 지원합니다."
+            description = "현재 사용자의 채팅 세션 목록을 조회합니다. 상태(ACTIVE/ENDED/ABANDONED) 필터 및 페이지네이션을 지원합니다."
     )
     @GetMapping
     public ResponseEntity<ApiResponse<SessionListResponse>> getSessions(
             @Parameter(hidden = true) @AuthenticationPrincipal String principal,
-            @Parameter(description = "세션 상태 필터 (ONGOING | ENDED). 미입력 시 전체 조회") @RequestParam(required = false) String status,
+            @Parameter(description = "세션 상태 필터 (ACTIVE | ENDED | ABANDONED). 미입력 시 전체 조회") @RequestParam(required = false) String status,
             @Parameter(description = "페이지 번호 (0부터 시작)") @RequestParam(defaultValue = "0") int page,
             @Parameter(description = "페이지 크기") @RequestParam(defaultValue = "20") int size) {
 
