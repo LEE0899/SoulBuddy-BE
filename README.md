@@ -41,21 +41,7 @@ src/main/java/com/soulbuddy
 
 ---
 
-## 담당 파트: DB 설계 및 API 구현
-
-### DB 설계
-
-MySQL 8 · 테이블 11개
-
-| 영역 | 테이블 | 설명 |
-|---|---|---|
-| 인증 / 사용자 | `users` · `profiles` · `user_settings` | 소셜 로그인 회원, 온보딩 설문 결과, 사용자 설정 |
-| 채팅 | `chat_sessions` · `chat_messages` | 상담 세션, 메시지별 감정 · 위험도 · 개입 유형 |
-| 아카이브 | `summaries` · `emotion_logs` | 세션 종료 시 요약, 감정 발생 기록 |
-| 세이프티 | `safety_events` · `self_assessments` · `counseling_centers` | 위기 감지 이력, 자가 설문, 상담센터 정보 |
-| AI / RAG | `rag_chunks` | 과거 상담 검색용 인덱스 |
-
-![ERD](docs/erd.png)
+## 담당 파트: API 구현 및 DB 설계
 
 ### API 구현
 
@@ -71,6 +57,19 @@ Main · Archive 파트 API 담당
 | GET | `/api/chat/history/{sessionId}` | 대화 이력 조회 |
 | GET | `/api/dashboard/me` | 내 감정 통계 · 상담 요약 대시보드 |
 
+### DB 설계
+
+MySQL 8 · 테이블 11개
+
+| 영역 | 테이블 | 설명 |
+|---|---|---|
+| 인증 / 사용자 | `users` · `profiles` · `user_settings` | 소셜 로그인 회원, 온보딩 설문 결과, 사용자 설정 |
+| 채팅 | `chat_sessions` · `chat_messages` | 상담 세션, 메시지별 감정 · 위험도 · 개입 유형 |
+| 아카이브 | `summaries` · `emotion_logs` | 세션 종료 시 요약, 감정 발생 기록 |
+| 세이프티 | `safety_events` · `self_assessments` · `counseling_centers` | 위기 감지 이력, 자가 설문, 상담센터 정보 |
+| AI / RAG | `rag_chunks` | 과거 상담 검색용 인덱스 |
+
+![ERD](docs/erd.png)
 
 ---
 
