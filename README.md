@@ -57,7 +57,7 @@ MySQL 8 · 테이블 11개
 
 ![ERD](docs/erd.png)
 
-### API (Main · Archive 파트)
+### API 구현
 
 Main · Archive 파트 API 담당
 
