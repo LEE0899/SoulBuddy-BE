@@ -45,7 +45,7 @@ src/main/java/com/soulbuddy
 
 ### API 구현
 
-Main · Archive 파트 API 담당
+Main · Archive 파트 API 담당 · 📄 [API 명세](docs/api-spec.pdf) ([swagger.json](docs/swagger.json))
 
 | Method | Endpoint | 설명 |
 |---|---|---|
@@ -59,7 +59,7 @@ Main · Archive 파트 API 담당
 
 ### DB 설계
 
-MySQL 8 · 테이블 11개
+MySQL 8 · 테이블 11개 · 📄 [스키마 SQL](docs/schema.sql)
 
 | 영역 | 테이블 | 설명 |
 |---|---|---|
