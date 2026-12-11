@@ -69,7 +69,6 @@ MySQL 8 · 테이블 11개
 | GET | `/api/chat/history/{sessionId}` | 대화 이력 조회 |
 | GET | `/api/dashboard/me` | 내 감정 통계 · 상담 요약 대시보드 |
 
-전체 명세는 서버 실행 후 `/swagger-ui.html`에서 확인할 수 있습니다.
 
 ---
 
