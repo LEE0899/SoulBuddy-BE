@@ -55,7 +55,7 @@ Main · Archive 파트 API 담당
 | PATCH | `/api/sessions/{sessionId}/end` | 세션 종료 |
 | PATCH | `/api/sessions/{sessionId}/pre-chat-emotion` | 상담 전 감정 기록 |
 | GET | `/api/chat/history/{sessionId}` | 대화 이력 조회 |
-| GET | `/api/dashboard/me` | 내 감정 통계 · 상담 요약 대시보드 |
+| GET | `/api/dashboard/me` | 상담 요약 대시보드 |
 
 ### DB 설계
 
