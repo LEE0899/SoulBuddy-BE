@@ -41,7 +41,7 @@ src/main/java/com/soulbuddy
 
 ---
 
-## 내 담당: DB 설계 및 백엔드
+## 담당 파트: DB 설계 및 백엔드
 
 ### DB 설계
 
