@@ -15,11 +15,11 @@
 ```
 src/main/java/com/soulbuddy
 ├── domain/
-│   ├── chat/        # 상담 세션 · 대화          ← 담당
-│   ├── emotion/     # 감정 로그                 ← 담당
-│   ├── dashboard/   # 대시보드                  ← 담당
-│   ├── counseling/  # 상담센터 안내             (통합 후 버그 수정)
-│   ├── safety/      # 위험 이벤트               (통합 · 구조 정리)
+│   ├── chat/        # 상담 세션 · 대화
+│   ├── emotion/     # 감정 로그
+│   ├── dashboard/   # 대시보드
+│   ├── counseling/  # 상담센터 안내
+│   ├── safety/      # 위험 이벤트
 │   ├── summary/     # 상담 요약
 │   └── user/ auth/  # 회원 · 인증
 ├── ai/              # LLM 연동 (프롬프트 · 분류 · 응답 파싱)
