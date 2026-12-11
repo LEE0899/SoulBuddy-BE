@@ -59,7 +59,7 @@ MySQL 8 · 테이블 11개
 
 ### API (Main · Archive 파트)
 
-서비스 흐름 중 **Main**(대화 선택 · 채팅 전 감정 · 채팅 · 요약)과 **Archive**(기록 보기 · 기록 상세) 파트의 API를 담당했습니다.
+Main · Archive 파트 API 담당
 
 | Method | Endpoint | 설명 |
 |---|---|---|
