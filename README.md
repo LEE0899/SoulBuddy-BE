@@ -1,7 +1,6 @@
 # Soul Buddy - AI 심리상담 챗봇 (Backend)
 
 > 2026.03 - 2026.06 · 강원대학교 캡스톤 디자인 · 팀원 5명 · **백엔드 및 DB 담당**
-> 원본 레포: [Soul-Buddy/Soul-Buddy-BE](https://github.com/Soul-Buddy/Soul-Buddy-BE) · 프론트엔드: [Soul-Buddy/Soul-Buddy-FE](https://github.com/Soul-Buddy/Soul-Buddy-FE)
 
 **"당신 주머니 속의 상담소"**
 우울감을 느껴도 대부분 혼자 참고 넘어가는 사람들을 위해, 언제든 대화할 수 있는 AI 상담과 전문 상담센터 연계를 하나로 묶은 서비스입니다.
