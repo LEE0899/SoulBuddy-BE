@@ -78,7 +78,6 @@ MySQL 8 · 테이블 11개
 - **Language / Framework:** Java 17, Spring Boot 3.2
 - **DB / ORM:** MySQL 8, Spring Data JPA
 - **Docs:** Swagger (springdoc-openapi)
-- **Infra:** Docker, GitHub Actions (CI/CD), AWS EC2
 
 ---
 
