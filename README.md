@@ -45,18 +45,17 @@ src/main/java/com/soulbuddy
 
 ### DB 설계
 
-MySQL 8 · 테이블 11개 (인증/사용자 · 채팅 · 아카이브 · 세이프티 · RAG)
+MySQL 8 · 테이블 11개
+
+| 영역 | 테이블 | 설명 |
+|---|---|---|
+| 인증 / 사용자 | `users` · `profiles` · `user_settings` | 소셜 로그인 회원, 온보딩 설문 결과, 사용자 설정 |
+| 채팅 | `chat_sessions` · `chat_messages` | 상담 세션, 메시지별 감정 · 위험도 · 개입 유형 |
+| 아카이브 | `summaries` · `emotion_logs` | 세션 종료 시 요약, 감정 발생 기록 |
+| 세이프티 | `safety_events` · `self_assessments` · `counseling_centers` | 위기 감지 이력, 자가 설문, 상담센터 정보 |
+| AI / RAG | `rag_chunks` | 과거 상담 검색용 인덱스 |
 
 ![ERD](docs/erd.png)
-
-**주요 설계 포인트**
-- **Soft Delete:** 상담 기록은 지우지 않고 `chat_sessions.deleted_at`으로 숨김 처리, 조회 시 `deleted_at IS NULL` 조건 사용
-- **설정 테이블 분리:** 자주 바뀌는 토글은 `user_settings`로 분리해 `profiles`의 잦은 UPDATE를 피함
-- **감정 이벤트 로그:** `emotion_logs.source`(PRE_CHAT · MESSAGE · SUMMARY)로 감정 발생 출처를 구분해 대시보드 통계에 활용
-- **참조 무결성:** 메시지 · 요약이 삭제돼도 로그는 남도록 `ON DELETE SET NULL` 적용
-- **운영 데이터의 DB화:** 상담센터 정보를 `counseling_centers` 테이블로 관리해 앱 재배포 없이 번호 수정 가능
-
-테이블별 컬럼 명세와 화면별 DB 조작은 [DB 스키마 명세](docs/db-schema.pdf)에 정리되어 있습니다.
 
 ### API
 
