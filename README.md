@@ -1,6 +1,6 @@
 # Soul Buddy - AI 심리상담 챗봇 (Backend)
 
-> 2026.03 - 2026.06 · 강원대학교 캡스톤 디자인 · 팀원 5명 · **백엔드 및 DB 담당**
+> 2026.03 - 2026.06 · 강원대학교 캡스톤 디자인 · 팀원 5명 · **DB 설계 및 백엔드 담당**
 
 **"당신 주머니 속의 상담소"**
 우울감을 느껴도 대부분 혼자 참고 넘어가는 사람들을 위해, 언제든 대화할 수 있는 AI 상담과 전문 상담센터 연계를 하나로 묶은 서비스입니다.
@@ -41,7 +41,7 @@ src/main/java/com/soulbuddy
 
 ---
 
-## 내 담당: 백엔드 및 DB
+## 내 담당: DB 설계 및 백엔드
 
 ### 구현
 
@@ -79,18 +79,7 @@ MySQL 8 · 테이블 11개 (인증/사용자 · 채팅 · 아카이브 · 세이
 
 ---
 
-## 기술 스택
-
-- **Language / Framework:** Java 17, Spring Boot 3.2
-- **DB / ORM:** MySQL 8, Spring Data JPA
-- **Auth:** Spring Security, Google OAuth 2.0, JWT
-- **AI 연동:** Naver HyperCLOVA X (팀원 담당)
-- **Docs:** Swagger (springdoc-openapi)
-- **Infra:** Docker, GitHub Actions (CI/CD), AWS EC2
-
----
-
-## 주요 API (담당 영역)
+## API (담당)
 
 | Method | Endpoint | 설명 |
 |---|---|---|
@@ -103,6 +92,17 @@ MySQL 8 · 테이블 11개 (인증/사용자 · 채팅 · 아카이브 · 세이
 | GET | `/api/dashboard/me` | 내 감정 통계 · 상담 요약 대시보드 |
 
 전체 명세는 서버 실행 후 `/swagger-ui.html`에서 확인할 수 있습니다.
+
+---
+
+## 기술 스택
+
+- **Language / Framework:** Java 17, Spring Boot 3.2
+- **DB / ORM:** MySQL 8, Spring Data JPA
+- **Auth:** Spring Security, Google OAuth 2.0, JWT
+- **AI 연동:** Naver HyperCLOVA X (팀원 담당)
+- **Docs:** Swagger (springdoc-openapi)
+- **Infra:** Docker, GitHub Actions (CI/CD), AWS EC2
 
 ---
 
